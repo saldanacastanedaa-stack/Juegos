@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Horarios MLB</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f4f4f4;
+
+            text-align: center;
+
+        }
+
+        h1 {
+
+            background-color: #0b3d91;
+
+            color: white;
+
+            padding: 15px;
+
+        }
+
+        table {
+
+            margin: 20px auto;
+
+            border-collapse: collapse;
+
+            width: 70%;
+
+            background-color: white;
+
+        }
+
+        th, td {
+
+            border: 1px solid #ccc;
+
+            padding: 10px;
+
+        }
+
+        th {
+
+            background-color: #0b3d91;
+
+            color: white;
+
+        }
+
+        tr:nth-child(even) {
+
+            background-color: #f2f2f2;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Horarios de Juegos MLB</h1>
+
+    <table>
+
+        <tr>
+
+            <th>Equipo Local</th>
+
+            <th>Equipo Visitante</th>
+
+            <th>Hora</th>
+
+        </tr>
+
+        <tr>
+
+            <td>Yankees</td>
+
+            <td>Red Sox</td>
+
+            <td>13:05</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Dodgers</td>
+
+            <td>Giants</td>
+
+            <td>15:10</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Cubs</td>
+
+            <td>Cardinals</td>
+
+            <td>18:40</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Astros</td>
+
+            <td>Rangers</td>
+
+            <td>19:10</td>
+
+        </tr>
+
+    </table>
+
+</body>
+
+</html
